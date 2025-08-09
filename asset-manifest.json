@@ -1,21 +1,21 @@
 {
   "files": {
-    "main.css": "/krupali/static/css/main.f855e6bc.css",
-    "main.js": "/krupali/static/js/main.47b4899f.js",
-    "static/js/453.5d79306b.chunk.js": "/krupali/static/js/453.5d79306b.chunk.js",
-    "static/media/tour.png": "/krupali/static/media/tour.6b0ad51dd14fc3f228f8.png",
-    "static/media/img2.png": "/krupali/static/media/img2.6e67e96d6d33d56a16fd.png",
-    "static/media/food.png": "/krupali/static/media/food.8a60c2e0a1b3f1d75942.png",
-    "static/media/image.png": "/krupali/static/media/image.85deb73f71615b934db7.png",
-    "static/media/attend.jpeg": "/krupali/static/media/attend.8cf7b26067074f7f71a8.jpeg",
-    "static/media/HeroImage.jpeg": "/krupali/static/media/HeroImage.c79902741cf9eed199b8.jpeg",
-    "index.html": "/krupali/index.html",
-    "main.f855e6bc.css.map": "/krupali/static/css/main.f855e6bc.css.map",
-    "main.47b4899f.js.map": "/krupali/static/js/main.47b4899f.js.map",
-    "453.5d79306b.chunk.js.map": "/krupali/static/js/453.5d79306b.chunk.js.map"
+    "main.css": "/Krupali/static/css/main.f855e6bc.css",
+    "main.js": "/Krupali/static/js/main.2c052966.js",
+    "static/js/453.5d79306b.chunk.js": "/Krupali/static/js/453.5d79306b.chunk.js",
+    "static/media/tour.png": "/Krupali/static/media/tour.6b0ad51dd14fc3f228f8.png",
+    "static/media/img2.png": "/Krupali/static/media/img2.6e67e96d6d33d56a16fd.png",
+    "static/media/food.png": "/Krupali/static/media/food.8a60c2e0a1b3f1d75942.png",
+    "static/media/image.png": "/Krupali/static/media/image.85deb73f71615b934db7.png",
+    "static/media/attend.jpeg": "/Krupali/static/media/attend.8cf7b26067074f7f71a8.jpeg",
+    "static/media/HeroImage.jpeg": "/Krupali/static/media/HeroImage.c79902741cf9eed199b8.jpeg",
+    "index.html": "/Krupali/index.html",
+    "main.f855e6bc.css.map": "/Krupali/static/css/main.f855e6bc.css.map",
+    "main.2c052966.js.map": "/Krupali/static/js/main.2c052966.js.map",
+    "453.5d79306b.chunk.js.map": "/Krupali/static/js/453.5d79306b.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.47b4899f.js"
+    "static/js/main.2c052966.js"
   ]
 }
